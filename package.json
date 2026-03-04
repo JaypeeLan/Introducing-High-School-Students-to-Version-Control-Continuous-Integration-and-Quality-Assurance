@@ -1,0 +1,20 @@
+{
+  "name": "student-dev-practices-project",
+  "version": "1.0.0",
+  "description": "Hands-on project for learning Git, CI, and QA practices.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "lint": "node scripts/lint.js",
+    "build": "node scripts/build.js"
+  },
+  "keywords": [
+    "git",
+    "ci",
+    "qa",
+    "education"
+  ],
+  "author": "Student Team",
+  "license": "MIT"
+}
