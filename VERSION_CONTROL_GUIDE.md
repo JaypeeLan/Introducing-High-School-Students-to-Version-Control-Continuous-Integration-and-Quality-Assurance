@@ -63,3 +63,17 @@ git pull origin main
 - At least one feature branch merged into `main`
 - Pull request discussion/comments
 - Evidence of conflict resolution (if done during class collaboration)
+
+## 6) Evidence in This Repository
+
+This repository already includes a complete branch-and-merge example:
+
+- `7ac821c`: Initial commit on `main`
+- `129b012`: Feature commit on `feature/class-summary`
+- `553baf3`: Merge commit from `feature/class-summary` into `main`
+
+Use this command to view the graph:
+
+```bash
+git log --oneline --graph --decorate --all
+```

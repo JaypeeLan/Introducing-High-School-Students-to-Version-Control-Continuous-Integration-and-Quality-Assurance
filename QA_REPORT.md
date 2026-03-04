@@ -13,11 +13,12 @@ Features covered:
 - Letter-grade assignment across boundary ranges
 - Student report object generation
 - Validation for invalid student names
+- Class-level summary statistics from multiple student reports
 
 Current test status:
 
-- Total tests: 11
-- Passed: 11
+- Total tests: 13
+- Passed: 13
 - Failed: 0
 
 ## 2) Linting and Code Style Checks
@@ -58,4 +59,4 @@ Summary of updates after review:
 
 - Improved variable naming for readability
 - Added test case for invalid score range
-- Clarified merge steps in version control documentation
+- Added class summary feature with tests in a separate feature branch

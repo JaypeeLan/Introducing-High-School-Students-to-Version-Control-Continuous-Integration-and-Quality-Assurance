@@ -23,6 +23,7 @@ The sample app is a small **Gradebook** tool that calculates averages and grades
 │   └── gradebook.test.js
 ├── QA_REPORT.md
 ├── REFLECTION.md
+├── SUBMISSION_CHECKLIST.md
 └── VERSION_CONTROL_GUIDE.md
 ```
 
@@ -71,5 +72,6 @@ QA artifacts included:
 - Lint checks in `scripts/lint.js`
 - QA summary in [QA_REPORT.md](QA_REPORT.md)
 - Reflection in [REFLECTION.md](REFLECTION.md)
+- Submission checklist in [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md)
 
 Peer review should be done using GitHub pull requests before merging changes into `main`.
