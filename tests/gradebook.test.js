@@ -3,7 +3,8 @@ const assert = require("node:assert/strict");
 const {
   calculateAverage,
   assignLetterGrade,
-  createStudentReport
+  createStudentReport,
+  getClassSummary
 } = require("../src/gradebook");
 
 test("calculateAverage returns a rounded average", () => {
@@ -57,4 +58,26 @@ test("createStudentReport returns the full report structure", () => {
 
 test("createStudentReport throws for invalid student name", () => {
   assert.throws(() => createStudentReport("", [80, 90]), /non-empty string/);
+});
+
+test("getClassSummary returns aggregate class performance", () => {
+  const reports = [
+    createStudentReport("Alice", [80, 90, 100]),
+    createStudentReport("Bola", [60, 70, 80]),
+    createStudentReport("Chidi", [40, 50, 60])
+  ];
+
+  const summary = getClassSummary(reports);
+
+  assert.deepEqual(summary, {
+    studentCount: 3,
+    classAverage: 70,
+    passRate: 66.67,
+    highestAverage: 90,
+    lowestAverage: 50
+  });
+});
+
+test("getClassSummary throws for invalid report array", () => {
+  assert.throws(() => getClassSummary([]), /non-empty array/);
 });
